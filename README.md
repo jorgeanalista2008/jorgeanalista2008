@@ -5,7 +5,7 @@
 
   <p align="center">
     <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8¢er=true&vCenter=true&width=650&lines=Construyendo+software+escalable+y+de+alto+rendimiento;Especialista+en+Next.js%2C+NestJS+y+Arquitectura+Cloud;Modernizando+sistemas+legacy+y+soluciones+ERP" alt="Typing SVG" />
+      <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0284c7&height=140&section=header&text=Jorge%20Flores&fontSize=42&fontColor=ffffff&desc=Full-Stack%20Software%20Engineer%20%7C%20Arquitectura%20Empresarial%20%26%20SaaS&descSize=16&descAlignY=72" width="100%" />
     </a>
   </p>
 
