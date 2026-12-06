@@ -1,13 +1,7 @@
 <div align="center">
-  
-  # 👋 ¡Hola! Soy Jorge Flores
-  ### Full-Stack Software Engineer | Arquitectura Empresarial & SaaS
+  <img src="./banner.svg" alt="Jorge Flores - Full-Stack Software Engineer" width="100%" />
 
-  <p align="center">
-    <a href="https://git.io/typing-svg">
-      <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0284c7&height=140&section=header&text=Jorge%20Flores&fontSize=42&fontColor=ffffff&desc=Full-Stack%20Software%20Engineer%20%7C%20Arquitectura%20Empresarial%20%26%20SaaS&descSize=16&descAlignY=72" width="100%" />
-    </a>
-  </p>
+  <br/>
 
   <p align="center">
     <img src="https://komarev.com/ghpvc/?username=jorgeanalista2008&color=0ea5e9&style=for-the-badge&label=VISITAS" alt="Vistas de perfil" />
@@ -18,7 +12,6 @@
       <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
   </p>
-
 </div>
 
 ---
